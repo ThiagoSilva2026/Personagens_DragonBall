@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link rel="icon"  href="Imagens/favicon.ico">
+    <title>Personagens de Dragon Ball</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logoHe">
+        <img src="Imagens/dragonball-ofc.png" alt="logo do site">
+      </div>
+    </header>
+
+    <div class="formUser">
+      <!-- Info do genero -->
+      <div>
+        Gênero
+        <input type="radio" name="g"  checked value=""/> Ambos
+        <input type="radio" name="g" value="male"/> Homem
+        <input type="radio" name="g" value="female"/> Mulher
+      </div>
+
+      <!-- Info da Raca -->
+      <div>
+        Raça
+        <select id="race">
+          <option value="">Todas</option>
+          <option value="Saiyan">Sayajin</option>
+          <option value="Human">Humanos</option>
+          <option value="Android">Androids</option>
+          <option value="Namekian">Namekuseijins</option>
+          <option value="Frieza race">Raça do Freeza</option>
+          <option value="Angel">Anjos</option>
+          <option value="God">Deuses</option>
+        </select>
+      </div>
+
+      <button onclick="buscar()">Buscar Personagens</button>
+    </div>
+
+    <hr />
+
+    <div class="allUsers">
+      <div class="user">
+        <div class="avatar">
+          <img src="https://dragonball-api.com/characters/goku_normal.webp" />
+        </div>
+        <div class="data">
+          <p>Goku</p>
+          <p>
+            <span>Sayajin - Male</span>
+          </p>
+          <p>
+            <span>Base KI:</span> <br />
+            <span>6000000</span>
+          </p>
+          <p>
+            <span>Total KI:</span> <br />
+            <span>6000000</span>
+          </p>
+        </div>
+      </div>
+
+
+    </div>
+      <footer>&copy 2026 Personagens de Dragon Ball - Todos os direitos reservados</footer>
+     
+    <script src="script.js"></script>
+    
+
+  </body>
+</html>
